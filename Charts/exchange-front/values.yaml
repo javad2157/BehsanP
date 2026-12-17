@@ -5,9 +5,9 @@
 replicaCount: 1
 deploymentName: exchange-front
 image:
-  repository: "192.168.236.156:8083/exchange-frontend-kashef"
+  repository: "192.168.236.156:8083/exchange-frontend"
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "production-b4b527de"
+  tag: "production-0120fff5"
 
 imagePullSecrets: [ ]
 nameOverride: ""
