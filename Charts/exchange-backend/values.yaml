@@ -88,6 +88,7 @@ affinity: {}
 
 
 # affinity: {}
+axoexsecret: axoex-certificates
 secretName: saraf-secrets
 environmentVariables:
   - name: PORT
