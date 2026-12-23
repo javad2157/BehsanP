@@ -41,5 +41,3 @@ spec:
             sources:
               - secret:
                   name: {{ .Values.axoexsecret }}
-              - secret:
-                  name: {{ .Values.axoexsecret2 }}
