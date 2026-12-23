@@ -30,14 +30,3 @@ spec:
                   name: {{ $.Values.secretName }}
                   key: {{ .key }}
             {{- end }}
-          volumeMounts:
-            - name: wallet-secrets
-              mountPath: /run/secrets/axoex/
-              readOnly: true
-      volumes:
-        - name: wallet-secrets
-          projected:
-            defaultMode: 0400
-            sources:
-              - secret:
-                  name: {{ .Values.axoexsecret }}
