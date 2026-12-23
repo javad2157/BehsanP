@@ -41,7 +41,7 @@ service:
 ingress:
   enabled: true
 
-  hostname: bsaraf.behestanrh.net
+  hostname: bsaraf.axoex.ir
 
   className: traefik
 
