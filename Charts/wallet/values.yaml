@@ -79,6 +79,8 @@ affinity: {}
 
 # affinity: {}
 secretName: wallet-secrets
+axoexsecret: wallet-certificates
+axoexsecret2: wallet-privatekey
 environmentVariables:
   - name: AUTH_URL
     key: AUTH_URL

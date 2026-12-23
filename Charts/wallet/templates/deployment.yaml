@@ -30,3 +30,17 @@ spec:
                   name: {{ $.Values.secretName }}
                   key: {{ .key }}
             {{- end }}
+          volumeMounts:
+            - name: wallet-certificates
+              mountPath: /run/secrets/axoex/
+              readOnly: true
+            - name: wallet-privatekey
+              mountPath: /run/secrets/axoex/
+              readOnly: true
+      volumes:
+        - name: wallet-certificates
+          secret:
+            secretName: {{ .Values.axoexsecret }}
+        - name: wallet-privatekey
+          secret:
+            secretName: {{ .Values.axoexsecret2 }}
