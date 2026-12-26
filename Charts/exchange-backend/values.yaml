@@ -5,7 +5,7 @@ image:
   repository: "192.168.236.156:8083/exchange-backend"
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "production-380868f5"
+  tag: "production-91aefd5a"
 
 imagePullSecrets: []
 nameOverride: ""
@@ -145,4 +145,5 @@ environmentVariables:
     key: SQL_DB_USER
   - name: SENTRY_DSN
     key: SENTRY_DSN
-
+  - name: PRIVATE_KEY_PATH
+    key: PRIVATE_KEY_PATH
