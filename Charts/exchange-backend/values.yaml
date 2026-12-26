@@ -5,7 +5,7 @@ image:
   repository: "192.168.236.156:8083/exchange-backend"
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "production-91aefd5a"
+  tag: "production-eb106734"
 
 imagePullSecrets: []
 nameOverride: ""
