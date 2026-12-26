@@ -32,7 +32,7 @@ spec:
             {{- end }}
           volumeMounts:
             - name: wallet-secrets
-              mountPath: /run/secrets/axoex/
+              mountPath: /run/secrets/wallet/
               readOnly: true
       volumes:
         - name: wallet-secrets
