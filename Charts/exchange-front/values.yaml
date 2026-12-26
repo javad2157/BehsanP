@@ -7,7 +7,7 @@ deploymentName: exchange-front
 image:
   repository: "192.168.236.156:8083/exchange-frontend"
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "production-e53b41d2"
+  tag: "production-17e6fa59"
 
 imagePullSecrets: [ ]
 nameOverride: ""
