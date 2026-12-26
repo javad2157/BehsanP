@@ -191,4 +191,4 @@ environmentVariables:
   - name: refahPan
     key: refahPan
   - name: PRIVATE_KEY_PATH
-    KEY: PRIVATE_KEY_PATH
+    key: PRIVATE_KEY_PATH
