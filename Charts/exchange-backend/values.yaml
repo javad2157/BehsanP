@@ -147,3 +147,17 @@ environmentVariables:
     key: SENTRY_DSN
   - name: PRIVATE_KEY_PATH
     key: PRIVATE_KEY_PATH
+  - name: MINIO_ENDPOINT
+    key: MINIO_ENDPOINT
+  - name: MINIO_ACCESS_KEY
+    key: MINIO_ACCESS_KEY
+  - name: MINIO_SECRET_KEY
+    key: MINIO_SECRET_KEY
+  - name: ALLOWED_NATIONAL_CODES
+    key: ALLOWED_NATIONAL_CODES
+  - name: CORS_ALLOWED_ORIGIN
+    key: CORS_ALLOWED_ORIGIN
+  - name: SMTP_USER
+    key: SMTP_USER
+  - name: SMTP_PASSWORD
+    key: SMTP_PASSWORD
