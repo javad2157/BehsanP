@@ -5,7 +5,7 @@ image:
   repository: "192.168.236.156:8083/exchange-backend"
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "production-eb106734"
+  tag: "production-afe2cc81"
 
 imagePullSecrets: []
 nameOverride: ""
@@ -165,4 +165,8 @@ environmentVariables:
     key: MONGO_URI
   - name: CORS_ALLOWED_ORIGINS
     key: CORS_ALLOWED_ORIGINS
+  - name: RBMQ_USER
+    key: RBMQ_USER
+  - name: RBMQ_PASSWORD
+    key: RBMQ_PASSWORD
   
