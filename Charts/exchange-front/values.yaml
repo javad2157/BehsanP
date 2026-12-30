@@ -62,3 +62,5 @@ secretName: saraf-frontend-secrets
 environmentVariables:
   - name: NEXT_PUBLIC_APP_BACKEND_URL
     key: NEXT_PUBLIC_APP_BACKEND_URL
+  - name: SESSION_ENCRYPTION_KEY
+    key: SESSION_ENCRYPTION_KEY
