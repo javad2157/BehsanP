@@ -86,6 +86,10 @@ tolerations: []
 
 affinity: {}
 
+hostAliases:
+  - ip: "192.168.236.150"
+    hostnames:
+      - "minio.axoexx.ir"
 
 # affinity: {}
 axoexsecret: axoex-certificates
